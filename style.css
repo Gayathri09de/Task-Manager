@@ -1,0 +1,97 @@
+body {
+      font-family: Arial, sans-serif;
+      background-color: #59e08f;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .container {
+      background: rgb(232, 233, 157);
+      padding: 20px;
+      width: 700px;
+      height: 400px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 8px;
+    }
+    h2 {
+      text-align: center;
+    }
+    #new-task {
+      width: 70%;
+      padding: 8px;
+      border: 1px solid white;
+      border-radius: 4px;
+    }
+    #add-task-btn {
+      padding: 8px 12px;
+      margin-left: 8px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    #add-task-btn:hover {
+      background-color: #0056b3;
+    }
+    ul {
+      list-style: none;
+      padding: 0;
+      margin-top: 20px;
+    }
+    li {
+      background:white;
+      border: 1px solid #ddd;
+      padding: 10px;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      border-radius: 4px;
+    }
+    li.completed label {
+      text-decoration: line-through;
+      color: gray;
+    }
+    li label {
+      flex: 1;
+      cursor: pointer;
+    }
+    li input[type="text"] {
+      flex: 1;
+      padding: 6px;
+      font-size: 1em;
+    }
+    button.edit-btn, button.delete-btn {
+      background: none;
+      border: none;
+      color: black;
+      cursor: pointer;
+      margin-left: 8px;
+    }
+    button.edit-btn:hover {
+      color: #0056b3;
+    }
+    button.delete-btn:hover {
+      color: #d9534f;
+    }
+    #progress-container {
+      margin-top: 20px;
+      background: #dddff2;
+      border-radius: 20px;
+      height: 20px;
+      width: 100%;
+    }
+    #progress-bar {
+      background: #28a745;
+      height: 100%;
+      width: 0%;
+      border-radius: 20px;
+      transition: width 0.3s ease;
+    }
+    #progress-text {
+      text-align: center;
+      margin-top: 6px;
+      font-weight: bold;
+      color: #555;
+    }
